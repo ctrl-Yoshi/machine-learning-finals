@@ -1,0 +1,29 @@
+[
+  {
+    "id": "lighter",
+    "title": "Lighter",
+    "file": "/models/lighter.onnx",
+    "size": 320,
+    "labels": [
+      "lighter"
+    ]
+  },
+  {
+    "id": "yoshi",
+    "title": "Yoshi",
+    "file": "/models/yoshi.onnx",
+    "size": 320,
+    "labels": [
+      "yoshi"
+    ]
+  },
+  {
+    "id": "monitor",
+    "title": "Monitor",
+    "file": "/models/monitor.onnx",
+    "size": 320,
+    "labels": [
+      "monitor"
+    ]
+  }
+]
